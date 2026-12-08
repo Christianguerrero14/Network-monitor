@@ -1,0 +1,6 @@
+# Archivos de registros
+*.log
+
+# Archivos temporales
+*.swp
+*~
