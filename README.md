@@ -16,6 +16,21 @@ Desarrollar una herramienta que facilite la consulta de parámetros básicos de 
 - **Sistema de registros (Logs):** almacena las operaciones realizadas con fecha, hora, categoría y resultado.
 - **Historial de registros:** permite consultar todos los eventos o filtrarlos por categoría.
 
+## Capturas de pantalla
+
+### Menú principal
+
+![Menú principal](screenshots/menu%20principal%20network_monitor.png)
+
+### Menú de historial de registros
+
+![Menú de historial de registros](screenshots/menu%20de%20historial%20de%20registros.png)
+
+### Registros de conectividad
+
+![Registros de conectividad](screenshots/Registros%20de%20conectividad.png)
+
+
 ## Tecnologías utilizadas
 
 - Kali Linux
