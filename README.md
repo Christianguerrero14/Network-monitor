@@ -20,15 +20,15 @@ Desarrollar una herramienta que facilite la consulta de parámetros básicos de 
 
 ### Menú principal
 
-![Menú principal](screenshots/menu%20principal%20network_monitor.png)
+![Menú principal](screenshot/menu%20principal%20network_monitor.png)
 
 ### Menú de historial de registros
 
-![Menú de historial de registros](screenshots/menu%20de%20historial%20de%20registros.png)
+![Menú de historial de registros](screenshot/menu%20de%20historial%20de%20registros.png)
 
 ### Registros de conectividad
 
-![Registros de conectividad](screenshots/Registros%20de%20conectividad.png)
+![Registros de conectividad](screenshot/Registros%20de%20conectividad.png)
 
 
 ## Tecnologías utilizadas
